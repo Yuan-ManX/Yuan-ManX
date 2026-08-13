@@ -29,6 +29,8 @@
 
 - **[赛博竹知了(zhuzhiliao)](https://zhuzhiliao.icu/) :**  赛博电子竹知了宇宙，赛博玩具铺！🎋
 
+- **[GenPlay](https://github.com/Yuan-ManX/GenPlay) :**  AI-Native Interactive Game Agent Platform. 🎮
+
 - **[Melo](https://github.com/Yuan-ManX/Melo) :**  Speak. Create. Belong. Your AI-Native Voice Agent, Intimate Voice Buddy! 🎙️
 
 - **[Trigen](https://github.com/Yuan-ManX/Trigen) :**  An AI-Native 3D Creation Agent Platform, Exploring the Creation of 3D Content! 💥
@@ -44,8 +46,6 @@
 - **[Canva AI apps](https://art.xecho.fun/) :**  Nobel Prize-Style Photo、Logo Master、Sticker Maker、DressUP、Sticker、Clay Style etc. 🕹️
 
 - **[Action](https://github.com/Yuan-ManX/Action) :**  AI-Native Agentic Creation Platform. 🎬 🎮
-
-- **[GenPlay](https://github.com/Yuan-ManX/GenPlay) :**  AI-Native Interactive Game Agent Platform. 🎮
 
 - **[SoundX](https://github.com/Yuan-ManX/SoundX) :**  AI-Native DAW (Digital Audio Workstation). 🎵
 
