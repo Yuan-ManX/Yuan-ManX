@@ -31,6 +31,8 @@
 
 - **[GenPlay](https://github.com/Yuan-ManX/GenPlay) :**  AI-Native Interactive Game Agent Platform. 🎮
 
+- **[ComfyUI-Agent](https://github.com/Yuan-ManX/ComfyUI-Agent) :**  Build, edit, and run ComfyUI workflows with AI agents. 🎮
+
 - **[Melo](https://github.com/Yuan-ManX/Melo) :**  Speak. Create. Belong. Your AI-Native Voice Agent, Intimate Voice Buddy! 🎙️
 
 - **[Trigen](https://github.com/Yuan-ManX/Trigen) :**  An AI-Native 3D Creation Agent Platform, Exploring the Creation of 3D Content! 💥
