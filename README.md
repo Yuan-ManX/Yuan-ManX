@@ -31,7 +31,7 @@
 
 - **[GenPlay](https://github.com/Yuan-ManX/GenPlay) :**  AI-Native Interactive Game Agent Platform. 🎮
 
-- **[ComfyUI-Agent](https://github.com/Yuan-ManX/ComfyUI-Agent) :**  Build, edit, and run ComfyUI workflows with AI agents. 🎮
+- **[ComfyUI-Agent](https://github.com/Yuan-ManX/ComfyUI-Agent) :**  Build, Edit, and Run ComfyUI Workflows with AI Agents. 🎮
 
 - **[Melo](https://github.com/Yuan-ManX/Melo) :**  Speak. Create. Belong. Your AI-Native Voice Agent, Intimate Voice Buddy! 🎙️
 
