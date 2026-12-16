@@ -27,6 +27,8 @@
 
 - **[SparkLabs](https://github.com/Yuan-ManX/SparkLabs) :**  The First AI-Native Game Engine. 💥 🎮
 
+- **[Fish Pocket](https://github.com/imsai-sh/fish-pocket) :**  Run DSH (DeepSeek Harness) natively on iPhone and iPad: no computer, no server. 🐟
+
 - **[赛博竹知了(zhuzhiliao)](https://zhuzhiliao.icu/) :**  赛博电子竹知了宇宙，赛博玩具铺！🎋
 
 - **[GenPlay](https://github.com/Yuan-ManX/GenPlay) :**  AI-Native Interactive Game Agent Platform. 🎮
